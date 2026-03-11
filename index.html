@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Oakline — Affordable, professional websites for small businesses across the UK. Clean design, honest prices, real results.">
+<meta name="keywords" content="affordable websites, web design UK, small business websites, Oakline">
+<meta property="og:title" content="Oakline — Affordable Websites">
+<meta property="og:description" content="Clean, modern websites for UK small businesses. Starting from £299.">
+<meta property="og:type" content="website">
+<title>Oakline — Affordable Websites for Small Businesses</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+<!-- ══ NAVIGATION ══════════════════════════════════════════ -->
+<header class="site-header" id="siteHeader" role="banner">
+  <nav class="nav-inner" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo" aria-label="Oakline home">
+      <svg class="nav-tree" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <path d="M14 3 C14 3 6 10 6 16 C6 20.4 9.6 24 14 24 C18.4 24 22 20.4 22 16 C22 10 14 3 14 3Z" fill="#6FAF7B"/>
+        <rect x="12.5" y="20" width="3" height="5" rx="1.5" fill="#2E5E3E"/>
+        <path d="M14 6 C14 6 8 12 8 17 C8 20 10.7 22.5 14 22.5" fill="#2E5E3E" opacity="0.5"/>
+      </svg>
+      <span class="nav-wordmark">Oak<span>line</span></span>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html" class="nav-link active">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn-primary nav-cta">Get a Free Quote</a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation" aria-modal="true">
+  <div class="mobile-menu-inner">
+    <ul role="list">
+      <li><a href="index.html" class="mobile-link">Home</a></li>
+      <li><a href="about.html" class="mobile-link">About</a></li>
+      <li><a href="services.html" class="mobile-link">Services</a></li>
+      <li><a href="contact.html" class="mobile-link">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn-primary" style="width:100%;text-align:center;margin-top:32px;">Get a Free Quote</a>
+  </div>
+</div>
+<div class="mobile-overlay" id="mobileOverlay"></div>
+
+<!-- ══ HERO ═════════════════════════════════════════════════ -->
+<main id="main-content">
+<section class="hero" aria-labelledby="heroHeading">
+  <div class="hero-bg-pattern" aria-hidden="true">
+    <svg class="hero-hills" viewBox="0 0 1440 260" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="200" cy="280" rx="500" ry="200" fill="rgba(111,175,123,0.10)"/>
+      <ellipse cx="800" cy="300" rx="700" ry="220" fill="rgba(111,175,123,0.08)"/>
+      <ellipse cx="1300" cy="290" rx="400" ry="180" fill="rgba(111,175,123,0.07)"/>
+    </svg>
+  </div>
+  <div class="container hero-container">
+    <div class="hero-content" data-animate="fade-up">
+      <div class="eyebrow">Affordable Websites · UK-Based · Fast Turnaround</div>
+      <h1 id="heroHeading" class="hero-heading">Your business deserves<br>a website that <em>works.</em></h1>
+      <p class="hero-desc">We build clean, modern, mobile-first websites for small businesses across the UK. No jargon, no hidden costs — just honest design that gets results.</p>
+      <div class="hero-actions">
+        <a href="contact.html" class="btn btn-primary btn-lg">Get a Free Quote</a>
+        <a href="services.html" class="btn btn-ghost btn-lg">See Our Services</a>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">✓</span>
+          <span>Fixed pricing — no surprises</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">✓</span>
+          <span>Sites delivered in 2–3 weeks</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">✓</span>
+          <span>Built for Google from day one</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual" data-animate="fade-up" data-delay="200" aria-hidden="true">
+      <div class="hero-mockup">
+        <div class="mockup-bar">
+          <div class="mockup-dots">
+            <span style="background:#FF5F57;"></span>
+            <span style="background:#FEBC2E;"></span>
+            <span style="background:#28C840;"></span>
+          </div>
+          <div class="mockup-url">oaklinewebsites.com</div>
+        </div>
+        <div class="mockup-screen">
+          <div class="mockup-nav-strip">
+            <span class="mockup-brand-text">OAKLINE</span>
+            <div class="mockup-nav-links">
+              <span>Home</span><span>About</span><span>Services</span>
+            </div>
+            <span class="mockup-btn">Contact</span>
+          </div>
+          <div class="mockup-hero-area">
+            <div class="mockup-eyebrow-line"></div>
+            <div class="mockup-h1">
+              <div class="mockup-line" style="width:75%;"></div>
+              <div class="mockup-line" style="width:55%;background:var(--leaf);opacity:0.7;"></div>
+            </div>
+            <div class="mockup-body-lines">
+              <div class="mockup-line sm" style="width:90%;"></div>
+              <div class="mockup-line sm" style="width:80%;"></div>
+              <div class="mockup-line sm" style="width:60%;"></div>
+            </div>
+            <div class="mockup-btns-row">
+              <div class="mockup-pill solid"></div>
+              <div class="mockup-pill outline"></div>
+            </div>
+          </div>
+          <div class="mockup-cards-row">
+            <div class="mockup-card"></div>
+            <div class="mockup-card"></div>
+            <div class="mockup-card"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ WHAT WE DO ═══════════════════════════════════════════ -->
+<section class="section-light" id="services" aria-labelledby="servicesHeading">
+  <div class="container">
+    <div class="section-header text-center" data-animate="fade-up">
+      <div class="eyebrow">What We Do</div>
+      <h2 id="servicesHeading" class="section-title">Everything you need to get online</h2>
+      <p class="section-desc">From a simple starter site to a full e-commerce shop — we've got a package that fits your budget and your goals.</p>
+    </div>
+    <div class="services-grid" role="list">
+      <article class="service-card" role="listitem" data-animate="fade-up" data-delay="0">
+        <div class="service-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="2" stroke="#2E5E3E" stroke-width="2"/><path d="M8 20h8M12 17v3" stroke="#2E5E3E" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="service-name">Website Design &amp; Build</h3>
+        <p class="service-desc">Pixel-perfect, mobile-first websites built from scratch. Fast, accessible, and ready for Google.</p>
+        <a href="services.html#design" class="service-link">Learn more <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="service-card" role="listitem" data-animate="fade-up" data-delay="100">
+        <div class="service-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="#2E5E3E" stroke-width="2"/><path d="M16.5 16.5L21 21" stroke="#2E5E3E" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="service-name">SEO Setup</h3>
+        <p class="service-desc">Every site leaves our hands search-engine ready — metadata, schema, page speed, the works.</p>
+        <a href="services.html#seo" class="service-link">Learn more <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="service-card" role="listitem" data-animate="fade-up" data-delay="200">
+        <div class="service-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h10M4 17h7" stroke="#2E5E3E" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="service-name">Content &amp; Copywriting</h3>
+        <p class="service-desc">We help you write clear, compelling copy that speaks to your customers — not at them.</p>
+        <a href="services.html#content" class="service-link">Learn more <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="service-card" role="listitem" data-animate="fade-up" data-delay="300">
+        <div class="service-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 3h18v4H3zM3 10h18v4H3zM3 17h18v4H3z" stroke="#2E5E3E" stroke-width="1.5" rx="1"/><rect x="3" y="3" width="18" height="4" rx="1" stroke="#2E5E3E" stroke-width="1.5"/><rect x="3" y="10" width="18" height="4" rx="1" stroke="#2E5E3E" stroke-width="1.5"/><rect x="3" y="17" width="18" height="4" rx="1" stroke="#2E5E3E" stroke-width="1.5"/></svg>
+        </div>
+        <h3 class="service-name">E-Commerce Stores</h3>
+        <p class="service-desc">A complete online shop with payment integration, product management, and a checkout that converts.</p>
+        <a href="services.html#ecommerce" class="service-link">Learn more <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="service-card" role="listitem" data-animate="fade-up" data-delay="400">
+        <div class="service-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="#2E5E3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="service-name">Hosting &amp; Maintenance</h3>
+        <p class="service-desc">We handle domain setup, SSL, and ongoing updates so you never need to think about the technical side.</p>
+        <a href="services.html#hosting" class="service-link">Learn more <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="service-card" role="listitem" data-animate="fade-up" data-delay="500">
+        <div class="service-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 4h16a2 2 0 012 2v12a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2z" stroke="#2E5E3E" stroke-width="2"/><path d="M9 9h6M9 13h4" stroke="#2E5E3E" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="service-name">Logo &amp; Branding</h3>
+        <p class="service-desc">Need a logo too? We'll create a clean, professional brand mark that looks great everywhere.</p>
+        <a href="services.html#branding" class="service-link">Learn more <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+    <div class="section-cta" data-animate="fade-up">
+      <a href="services.html" class="btn btn-ghost">View All Services &amp; Pricing</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ WHY CHOOSE US ══════════════════════════════════════════ -->
+<section class="section-green" id="why" aria-labelledby="whyHeading">
+  <div class="container">
+    <div class="section-header text-center" data-animate="fade-up">
+      <div class="eyebrow light">Why Oakline</div>
+      <h2 id="whyHeading" class="section-title light">Built on honesty. Delivered with care.</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-item" data-animate="fade-up" data-delay="0">
+        <div class="why-number" aria-hidden="true">01</div>
+        <h3 class="why-title">Transparent pricing</h3>
+        <p class="why-desc">You see the price before you say yes. No quote creep, no surprise invoices.</p>
+      </div>
+      <div class="why-item" data-animate="fade-up" data-delay="100">
+        <div class="why-number" aria-hidden="true">02</div>
+        <h3 class="why-title">Fast delivery</h3>
+        <p class="why-desc">Most sites go live within 2–3 weeks of your first brief. We move quickly and keep you updated.</p>
+      </div>
+      <div class="why-item" data-animate="fade-up" data-delay="200">
+        <div class="why-number" aria-hidden="true">03</div>
+        <h3 class="why-title">No jargon</h3>
+        <p class="why-desc">We speak plainly. If you're not sure what something means, just ask — we're always happy to explain.</p>
+      </div>
+      <div class="why-item" data-animate="fade-up" data-delay="300">
+        <div class="why-number" aria-hidden="true">04</div>
+        <h3 class="why-title">Mobile-first, always</h3>
+        <p class="why-desc">Over 60% of web traffic is on mobile. Every Oakline site works beautifully on every device.</p>
+      </div>
+      <div class="why-item" data-animate="fade-up" data-delay="400">
+        <div class="why-number" aria-hidden="true">05</div>
+        <h3 class="why-title">Google-ready from day one</h3>
+        <p class="why-desc">SEO best practices are baked in from the start. We don't bolt it on as an afterthought.</p>
+      </div>
+      <div class="why-item" data-animate="fade-up" data-delay="500">
+        <div class="why-number" aria-hidden="true">06</div>
+        <h3 class="why-title">Real human support</h3>
+        <p class="why-desc">You'll always speak to the person building your site. No ticket queues, no outsourcing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ OUR PROCESS ════════════════════════════════════════════ -->
+<section class="section-light" id="process" aria-labelledby="processHeading">
+  <div class="container">
+    <div class="section-header text-center" data-animate="fade-up">
+      <div class="eyebrow">Our Process</div>
+      <h2 id="processHeading" class="section-title">How it works</h2>
+      <p class="section-desc">Getting a website shouldn't be complicated. Here's exactly what happens when you work with us.</p>
+    </div>
+    <div class="process-steps" role="list">
+      <div class="process-step" role="listitem" data-animate="fade-up" data-delay="0">
+        <div class="step-number" aria-hidden="true">1</div>
+        <div class="step-connector" aria-hidden="true"></div>
+        <div class="step-content">
+          <h3 class="step-title">Free discovery call</h3>
+          <p class="step-desc">We start with a short, no-obligation chat to understand your business, your goals, and what you actually need from a website.</p>
+        </div>
+      </div>
+      <div class="process-step" role="listitem" data-animate="fade-up" data-delay="100">
+        <div class="step-number" aria-hidden="true">2</div>
+        <div class="step-connector" aria-hidden="true"></div>
+        <div class="step-content">
+          <h3 class="step-title">Clear proposal &amp; quote</h3>
+          <p class="step-desc">You'll receive a written proposal with a fixed price and timeline. No hidden extras — what you see is what you pay.</p>
+        </div>
+      </div>
+      <div class="process-step" role="listitem" data-animate="fade-up" data-delay="200">
+        <div class="step-number" aria-hidden="true">3</div>
+        <div class="step-connector" aria-hidden="true"></div>
+        <div class="step-content">
+          <h3 class="step-title">Design &amp; build</h3>
+          <p class="step-desc">We design and build your site, sharing progress along the way. You'll have two rounds of revisions to make sure everything is exactly right.</p>
+        </div>
+      </div>
+      <div class="process-step" role="listitem" data-animate="fade-up" data-delay="300">
+        <div class="step-number" aria-hidden="true">4</div>
+        <div class="step-connector" aria-hidden="true"></div>
+        <div class="step-content">
+          <h3 class="step-title">Review &amp; sign off</h3>
+          <p class="step-desc">You review the final site on a staging link before anything goes live. Only when you're happy do we proceed.</p>
+        </div>
+      </div>
+      <div class="process-step" role="listitem" data-animate="fade-up" data-delay="400">
+        <div class="step-number" aria-hidden="true">5</div>
+        <div class="step-connector" aria-hidden="true"></div>
+        <div class="step-content">
+          <h3 class="step-title">Go live</h3>
+          <p class="step-desc">We handle domain setup, hosting, SSL, and the launch. Your site goes live — and we're here if you need anything after.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ABOUT BRAND ════════════════════════════════════════════ -->
+<section class="section-mist" id="about-home" aria-labelledby="aboutHeading">
+  <div class="container">
+    <div class="about-home-inner">
+      <div class="about-home-text" data-animate="fade-up">
+        <div class="eyebrow">About Oakline</div>
+        <h2 id="aboutHeading" class="section-title">Simple, human, honest.</h2>
+        <p class="body-text">Oakline was built on a simple belief: every small business deserves a great website, not just businesses with big budgets. The oak represents strength, longevity, and quiet reliability — and that's exactly what we bring to every project.</p>
+        <p class="body-text">We keep things straightforward. Clear communication. Fixed prices. Fast delivery. No surprises.</p>
+        <a href="about.html" class="btn btn-primary" style="margin-top:8px;">Our Story</a>
+      </div>
+      <div class="about-home-visual" data-animate="fade-up" data-delay="200" aria-hidden="true">
+        <div class="about-card">
+          <div class="about-card-header">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <path d="M24 4 C24 4 10 17 10 27 C10 34.7 16.3 41 24 41 C31.7 41 38 34.7 38 27 C38 17 24 4 24 4Z" fill="#6FAF7B"/>
+              <rect x="21" y="35" width="6" height="9" rx="3" fill="#2E5E3E"/>
+              <path d="M24 8 C24 8 13 19 13 28 C13 32 16.5 36 21 38" fill="#2E5E3E" opacity="0.4"/>
+            </svg>
+            <div>
+              <div class="about-card-brand">Oakline</div>
+              <div class="about-card-sub">Affordable Websites</div>
+            </div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-item">
+              <div class="stat-number">£299</div>
+              <div class="stat-label">Starting price</div>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <div class="stat-number">2–3wk</div>
+              <div class="stat-label">Avg. turnaround</div>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Mobile responsive</div>
+            </div>
+          </div>
+          <div class="about-pillars">
+            <span class="pillar-tag">Simple</span>
+            <span class="pillar-tag">Transparent</span>
+            <span class="pillar-tag">Trustworthy</span>
+            <span class="pillar-tag">Affordable</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PRICING PREVIEW ════════════════════════════════════════ -->
+<section class="section-light" id="pricing" aria-labelledby="pricingHeading">
+  <div class="container">
+    <div class="section-header text-center" data-animate="fade-up">
+      <div class="eyebrow">Transparent Pricing</div>
+      <h2 id="pricingHeading" class="section-title">Fixed prices. No surprises.</h2>
+      <p class="section-desc">Every package is a one-off payment — no monthly fees, no hidden extras. You own your website.</p>
+    </div>
+    <div class="pricing-grid" role="list">
+      <article class="pricing-card" role="listitem" data-animate="fade-up" data-delay="0">
+        <div class="pricing-top">
+          <div class="pricing-badge">Starter</div>
+          <div class="pricing-name">Basic Site</div>
+          <div class="pricing-price">£299<span> one-off</span></div>
+          <p class="pricing-desc">Perfect for getting online fast.</p>
+        </div>
+        <ul class="pricing-features" aria-label="Features included">
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Up to 3 pages</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Mobile responsive</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Contact form</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Google-ready</li>
+          <li class="pricing-feature disabled" aria-label="Not included"><span class="check" aria-hidden="true">—</span>E-commerce</li>
+        </ul>
+        <a href="contact.html?plan=basic" class="btn btn-ghost pricing-cta">Get Started</a>
+      </article>
+      <article class="pricing-card featured" role="listitem" data-animate="fade-up" data-delay="100">
+        <div class="featured-label" aria-label="Most popular option">Most Popular</div>
+        <div class="pricing-top">
+          <div class="pricing-badge">Business</div>
+          <div class="pricing-name">Business Site</div>
+          <div class="pricing-price">£499<span> one-off</span></div>
+          <p class="pricing-desc">Everything a growing business needs.</p>
+        </div>
+        <ul class="pricing-features" aria-label="Features included">
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Up to 6 pages</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Mobile responsive</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Contact form</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Google-ready + SEO</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Blog / news section</li>
+        </ul>
+        <a href="contact.html?plan=business" class="btn btn-primary pricing-cta">Get Started <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="pricing-card" role="listitem" data-animate="fade-up" data-delay="200">
+        <div class="pricing-top">
+          <div class="pricing-badge">Full Package</div>
+          <div class="pricing-name">E-Commerce</div>
+          <div class="pricing-price">£799<span> one-off</span></div>
+          <p class="pricing-desc">Sell online with a complete shop.</p>
+        </div>
+        <ul class="pricing-features" aria-label="Features included">
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Unlimited pages</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Online shop setup</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Payment integration</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Full SEO package</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Priority support</li>
+        </ul>
+        <a href="contact.html?plan=ecommerce" class="btn btn-ghost pricing-cta">Get Started</a>
+      </article>
+    </div>
+    <p class="pricing-note" data-animate="fade-up">Need something custom? <a href="contact.html">Get in touch</a> — we're always happy to build a bespoke package.</p>
+  </div>
+</section>
+
+<!-- ══ CTA BAND ═══════════════════════════════════════════════ -->
+<section class="cta-band" aria-labelledby="ctaHeading">
+  <div class="container">
+    <div class="cta-inner" data-animate="fade-up">
+      <h2 id="ctaHeading" class="cta-heading">Ready to get online?</h2>
+      <p class="cta-desc">Get a free, no-obligation quote today. We'll come back to you within one working day.</p>
+      <div class="cta-actions">
+        <a href="contact.html" class="btn btn-white btn-lg">Get a Free Quote</a>
+        <a href="mailto:hello@oaklinewebsites.com" class="cta-email">hello@oaklinewebsites.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACT SNIPPET ════════════════════════════════════════ -->
+<section class="section-light" id="contact-home" aria-labelledby="contactHomeHeading">
+  <div class="container">
+    <div class="contact-home-grid">
+      <div class="contact-home-text" data-animate="fade-up">
+        <div class="eyebrow">Get In Touch</div>
+        <h2 id="contactHomeHeading" class="section-title">Let's talk about your website.</h2>
+        <p class="body-text">Whether you've got a clear brief or just a rough idea — we'd love to hear from you. Drop us a message and we'll get back to you the same day.</p>
+        <div class="contact-details">
+          <div class="contact-detail">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 4h16a2 2 0 012 2v12a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2z" stroke="#2E5E3E" stroke-width="2"/><path d="M22 6l-10 7L2 6" stroke="#2E5E3E" stroke-width="2"/></svg>
+            <a href="mailto:hello@oaklinewebsites.com">hello@oaklinewebsites.com</a>
+          </div>
+          <div class="contact-detail">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="#2E5E3E" stroke-width="2"/></svg>
+            <a href="tel:+441234567890">+44 (0)1234 567 890</a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap" data-animate="fade-up" data-delay="200">
+        <form class="contact-form" id="contactFormHome" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name-home" class="form-label">Your name <span aria-hidden="true">*</span></label>
+              <input type="text" id="name-home" name="name" class="form-input" placeholder="Jane Smith" required autocomplete="name">
+              <span class="form-error" role="alert" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="email-home" class="form-label">Email address <span aria-hidden="true">*</span></label>
+              <input type="email" id="email-home" name="email" class="form-input" placeholder="jane@yourbusiness.com" required autocomplete="email">
+              <span class="form-error" role="alert" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="business-home" class="form-label">Your business</label>
+            <input type="text" id="business-home" name="business" class="form-input" placeholder="Your business name" autocomplete="organization">
+          </div>
+          <div class="form-group">
+            <label for="message-home" class="form-label">Tell us about your project <span aria-hidden="true">*</span></label>
+            <textarea id="message-home" name="message" class="form-input form-textarea" placeholder="What kind of website are you after? Any ideas or inspiration?" rows="4" required></textarea>
+            <span class="form-error" role="alert" aria-live="polite"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <div class="form-success" id="formSuccessHome" role="status" aria-live="polite" hidden>
+            <span aria-hidden="true">✓</span> Thanks! We'll be in touch within one working day.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ══ FOOTER ═════════════════════════════════════════════════ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-hills" aria-hidden="true">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="200" cy="100" rx="500" ry="120" fill="rgba(111,175,123,0.08)"/>
+      <ellipse cx="900" cy="110" rx="700" ry="130" fill="rgba(111,175,123,0.06)"/>
+      <ellipse cx="1350" cy="95" rx="400" ry="110" fill="rgba(111,175,123,0.07)"/>
+    </svg>
+  </div>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo footer-logo" aria-label="Oakline home">
+          <svg width="32" height="32" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <path d="M14 3 C14 3 6 10 6 16 C6 20.4 9.6 24 14 24 C18.4 24 22 20.4 22 16 C22 10 14 3 14 3Z" fill="#6FAF7B"/>
+            <rect x="12.5" y="20" width="3" height="5" rx="1.5" fill="#4DA89B"/>
+            <path d="M14 6 C14 6 8 12 8 17 C8 20 10.7 22.5 14 22.5" fill="#3D7A52" opacity="0.6"/>
+          </svg>
+          <span class="footer-wordmark">Oak<span>line</span></span>
+        </a>
+        <p class="footer-tagline">Affordable websites for small businesses across the UK.</p>
+        <a href="mailto:hello@oaklinewebsites.com" class="footer-email">hello@oaklinewebsites.com</a>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-nav-col">
+          <h3 class="footer-nav-heading">Pages</h3>
+          <ul role="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav-col">
+          <h3 class="footer-nav-heading">Services</h3>
+          <ul role="list">
+            <li><a href="services.html#design">Web Design</a></li>
+            <li><a href="services.html#seo">SEO</a></li>
+            <li><a href="services.html#ecommerce">E-Commerce</a></li>
+            <li><a href="services.html#hosting">Hosting</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav-col">
+          <h3 class="footer-nav-heading">Legal</h3>
+          <ul role="list">
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© <span id="footerYear"></span> Oakline. All rights reserved.</p>
+      <p class="footer-location">Based in the UK · Serving clients nationwide</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

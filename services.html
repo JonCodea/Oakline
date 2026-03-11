@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Oakline Services — Web design, SEO, e-commerce, hosting and branding for UK small businesses. Fixed, transparent pricing.">
+<title>Services — Oakline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader" role="banner">
+  <nav class="nav-inner" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo" aria-label="Oakline home">
+      <svg class="nav-tree" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <path d="M14 3 C14 3 6 10 6 16 C6 20.4 9.6 24 14 24 C18.4 24 22 20.4 22 16 C22 10 14 3 14 3Z" fill="#6FAF7B"/>
+        <rect x="12.5" y="20" width="3" height="5" rx="1.5" fill="#2E5E3E"/>
+        <path d="M14 6 C14 6 8 12 8 17 C8 20 10.7 22.5 14 22.5" fill="#2E5E3E" opacity="0.5"/>
+      </svg>
+      <span class="nav-wordmark">Oak<span>line</span></span>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="services.html" class="nav-link active">Services</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn-primary nav-cta">Get a Free Quote</a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation" aria-modal="true">
+  <div class="mobile-menu-inner">
+    <ul role="list">
+      <li><a href="index.html" class="mobile-link">Home</a></li>
+      <li><a href="about.html" class="mobile-link">About</a></li>
+      <li><a href="services.html" class="mobile-link">Services</a></li>
+      <li><a href="contact.html" class="mobile-link">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn-primary" style="width:100%;text-align:center;margin-top:32px;">Get a Free Quote</a>
+  </div>
+</div>
+<div class="mobile-overlay" id="mobileOverlay"></div>
+
+<main id="main-content">
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-labelledby="servicesPageHeading">
+  <div class="container">
+    <div class="page-hero-content" data-animate="fade-up">
+      <span class="page-hero-eyebrow">What We Do</span>
+      <h1 id="servicesPageHeading" class="page-hero-heading">Everything your business<br>needs online.</h1>
+      <p class="page-hero-desc">From a simple starter site to a full e-commerce shop — we've got a package to fit your goals and your budget.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES DETAIL -->
+<section class="section-light">
+  <div class="container">
+
+    <!-- Web Design -->
+    <div class="service-detail" id="design">
+      <div data-animate="fade-up">
+        <div class="service-detail-number" aria-hidden="true">01</div>
+        <h2 class="service-detail-title">Website Design &amp; Build</h2>
+        <p class="service-detail-desc">We design and build bespoke websites from scratch — no templates, no page builders. Every site is hand-coded to be fast, accessible, and perfectly tailored to your brand.</p>
+        <ul class="service-detail-features" aria-label="Features included">
+          <li class="service-detail-feature">Custom design — never a template</li>
+          <li class="service-detail-feature">Mobile-first and fully responsive</li>
+          <li class="service-detail-feature">Fast page load speeds</li>
+          <li class="service-detail-feature">WCAG accessibility compliant</li>
+          <li class="service-detail-feature">Contact forms with validation</li>
+          <li class="service-detail-feature">Two rounds of revisions included</li>
+        </ul>
+        <a href="contact.html?service=design" class="btn btn-primary">Get a Quote for This</a>
+      </div>
+      <div class="service-detail-visual" data-animate="fade-up" data-delay="200" aria-hidden="true">
+        <div style="width:100%;">
+          <!-- Mini design mockup -->
+          <div style="background:var(--white);border-radius:16px;overflow:hidden;border:1px solid var(--border-light);box-shadow:var(--shadow-md);">
+            <div style="background:var(--oak-deep);padding:20px 24px;">
+              <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
+                <div style="width:36px;height:36px;background:var(--leaf);border-radius:50%;opacity:0.8;"></div>
+                <div><div style="width:80px;height:8px;background:rgba(255,255,255,0.7);border-radius:4px;margin-bottom:5px;"></div><div style="width:56px;height:6px;background:rgba(255,255,255,0.3);border-radius:4px;"></div></div>
+              </div>
+              <div style="width:65%;height:14px;background:rgba(255,255,255,0.85);border-radius:7px;margin-bottom:8px;"></div>
+              <div style="width:45%;height:14px;background:var(--leaf);border-radius:7px;opacity:0.8;margin-bottom:16px;"></div>
+              <div style="display:flex;gap:8px;"><div style="width:96px;height:28px;background:var(--leaf);border-radius:8px;"></div><div style="width:80px;height:28px;background:transparent;border:1.5px solid rgba(255,255,255,0.3);border-radius:8px;"></div></div>
+            </div>
+            <div style="padding:16px 24px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;">
+              <div style="height:48px;background:var(--mist-deep);border-radius:10px;border:1px solid var(--border-light);"></div>
+              <div style="height:48px;background:var(--mist-deep);border-radius:10px;border:1px solid var(--border-light);"></div>
+              <div style="height:48px;background:var(--mist-deep);border-radius:10px;border:1px solid var(--border-light);"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SEO -->
+    <div class="service-detail reverse" id="seo">
+      <div data-animate="fade-up">
+        <div class="service-detail-number" aria-hidden="true">02</div>
+        <h2 class="service-detail-title">SEO Setup</h2>
+        <p class="service-detail-desc">We build every site to be found. Search engine optimisation isn't an optional add-on at Oakline — it's woven into the way we code and structure every page from the start.</p>
+        <ul class="service-detail-features" aria-label="Features included">
+          <li class="service-detail-feature">Proper semantic HTML structure</li>
+          <li class="service-detail-feature">Meta titles, descriptions &amp; Open Graph tags</li>
+          <li class="service-detail-feature">Schema markup where relevant</li>
+          <li class="service-detail-feature">Google Search Console setup</li>
+          <li class="service-detail-feature">Sitemap.xml &amp; robots.txt</li>
+          <li class="service-detail-feature">Page speed optimisation</li>
+        </ul>
+        <a href="contact.html?service=seo" class="btn btn-primary">Get a Quote for This</a>
+      </div>
+      <div class="service-detail-visual" data-animate="fade-up" data-delay="200" aria-hidden="true">
+        <div style="width:100%;">
+          <div style="background:var(--white);border-radius:16px;padding:24px;border:1px solid var(--border-light);box-shadow:var(--shadow-sm);">
+            <div style="font-family:'Poppins',sans-serif;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--grey-light);margin-bottom:16px;">SEO Health</div>
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <div style="display:flex;align-items:center;gap:10px;"><div style="width:10px;height:10px;background:#28C840;border-radius:50%;"></div><div style="font-size:13px;color:var(--slate);font-weight:500;flex:1;">Page Speed</div><div style="font-size:12px;color:var(--oak);font-weight:700;">98/100</div></div>
+              <div style="display:flex;align-items:center;gap:10px;"><div style="width:10px;height:10px;background:#28C840;border-radius:50%;"></div><div style="font-size:13px;color:var(--slate);font-weight:500;flex:1;">Mobile Friendly</div><div style="font-size:12px;color:var(--oak);font-weight:700;">✓ Pass</div></div>
+              <div style="display:flex;align-items:center;gap:10px;"><div style="width:10px;height:10px;background:#28C840;border-radius:50%;"></div><div style="font-size:13px;color:var(--slate);font-weight:500;flex:1;">Meta Tags</div><div style="font-size:12px;color:var(--oak);font-weight:700;">✓ Set</div></div>
+              <div style="display:flex;align-items:center;gap:10px;"><div style="width:10px;height:10px;background:#28C840;border-radius:50%;"></div><div style="font-size:13px;color:var(--slate);font-weight:500;flex:1;">SSL Certificate</div><div style="font-size:12px;color:var(--oak);font-weight:700;">✓ Active</div></div>
+              <div style="display:flex;align-items:center;gap:10px;"><div style="width:10px;height:10px;background:#28C840;border-radius:50%;"></div><div style="font-size:13px;color:var(--slate);font-weight:500;flex:1;">Sitemap</div><div style="font-size:12px;color:var(--oak);font-weight:700;">✓ Indexed</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Content -->
+    <div class="service-detail" id="content">
+      <div data-animate="fade-up">
+        <div class="service-detail-number" aria-hidden="true">03</div>
+        <h2 class="service-detail-title">Content &amp; Copywriting</h2>
+        <p class="service-detail-desc">Not sure what to say on your website? We help you find the right words — plain, direct, and written for real people, not search engines.</p>
+        <ul class="service-detail-features" aria-label="Features included">
+          <li class="service-detail-feature">Concise, conversion-focused copy</li>
+          <li class="service-detail-feature">On-brand tone of voice</li>
+          <li class="service-detail-feature">Homepage, about and service pages</li>
+          <li class="service-detail-feature">Call-to-action copy that converts</li>
+          <li class="service-detail-feature">Keyword-aware without being forced</li>
+        </ul>
+        <a href="contact.html?service=content" class="btn btn-primary">Get a Quote for This</a>
+      </div>
+      <div class="service-detail-visual" data-animate="fade-up" data-delay="200" aria-hidden="true">
+        <div style="width:100%;">
+          <div style="background:var(--white);border-radius:16px;padding:28px;border:1px solid var(--border-light);box-shadow:var(--shadow-sm);">
+            <div style="font-family:'Poppins',sans-serif;font-size:16px;font-weight:800;color:var(--oak-deep);margin-bottom:12px;">Built for people. Found by Google.</div>
+            <div style="display:flex;flex-direction:column;gap:5px;margin-bottom:16px;">
+              <div style="height:8px;background:var(--border-light);border-radius:4px;width:95%;"></div>
+              <div style="height:8px;background:var(--border-light);border-radius:4px;width:85%;"></div>
+              <div style="height:8px;background:var(--border-light);border-radius:4px;width:90%;"></div>
+              <div style="height:8px;background:var(--border-light);border-radius:4px;width:70%;"></div>
+            </div>
+            <div style="display:flex;gap:8px;align-items:center;">
+              <span style="font-size:11px;font-weight:700;color:var(--oak);background:var(--mist-deep);padding:4px 12px;border-radius:100px;">Clear</span>
+              <span style="font-size:11px;font-weight:700;color:var(--oak);background:var(--mist-deep);padding:4px 12px;border-radius:100px;">Confident</span>
+              <span style="font-size:11px;font-weight:700;color:var(--oak);background:var(--mist-deep);padding:4px 12px;border-radius:100px;">Human</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- E-Commerce -->
+    <div class="service-detail reverse" id="ecommerce">
+      <div data-animate="fade-up">
+        <div class="service-detail-number" aria-hidden="true">04</div>
+        <h2 class="service-detail-title">E-Commerce Stores</h2>
+        <p class="service-detail-desc">Want to sell online? We set up complete shops with payment integration, product management, and a checkout flow that's built to convert.</p>
+        <ul class="service-detail-features" aria-label="Features included">
+          <li class="service-detail-feature">Full product catalogue setup</li>
+          <li class="service-detail-feature">Stripe / PayPal payment integration</li>
+          <li class="service-detail-feature">Secure checkout flow</li>
+          <li class="service-detail-feature">Order management system</li>
+          <li class="service-detail-feature">Mobile-optimised shopping experience</li>
+          <li class="service-detail-feature">VAT &amp; shipping configuration</li>
+        </ul>
+        <a href="contact.html?service=ecommerce" class="btn btn-primary">Get a Quote for This</a>
+      </div>
+      <div class="service-detail-visual" data-animate="fade-up" data-delay="200" aria-hidden="true">
+        <div style="width:100%;">
+          <div style="background:var(--white);border-radius:16px;padding:24px;border:1px solid var(--border-light);box-shadow:var(--shadow-sm);">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px;">
+              <div style="background:var(--mist-deep);border-radius:10px;padding:12px;border:1px solid var(--border-light);">
+                <div style="height:32px;background:var(--border-light);border-radius:6px;margin-bottom:8px;"></div>
+                <div style="height:7px;background:var(--border-light);border-radius:4px;margin-bottom:4px;width:80%;"></div>
+                <div style="height:10px;background:var(--oak);border-radius:4px;width:40%;opacity:0.7;"></div>
+              </div>
+              <div style="background:var(--mist-deep);border-radius:10px;padding:12px;border:1px solid var(--border-light);">
+                <div style="height:32px;background:var(--border-light);border-radius:6px;margin-bottom:8px;"></div>
+                <div style="height:7px;background:var(--border-light);border-radius:4px;margin-bottom:4px;width:70%;"></div>
+                <div style="height:10px;background:var(--oak);border-radius:4px;width:40%;opacity:0.7;"></div>
+              </div>
+            </div>
+            <div style="background:var(--oak);border-radius:10px;padding:12px;text-align:center;">
+              <div style="font-family:'Poppins',sans-serif;font-size:13px;font-weight:700;color:white;">Checkout → Pay Securely</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hosting -->
+    <div class="service-detail" id="hosting">
+      <div data-animate="fade-up">
+        <div class="service-detail-number" aria-hidden="true">05</div>
+        <h2 class="service-detail-title">Hosting &amp; Maintenance</h2>
+        <p class="service-detail-desc">We handle the technical side so you don't have to. Domain registration, SSL certificates, hosting setup, and ongoing updates — all taken care of.</p>
+        <ul class="service-detail-features" aria-label="Features included">
+          <li class="service-detail-feature">Domain registration &amp; management</li>
+          <li class="service-detail-feature">SSL certificate (HTTPS)</li>
+          <li class="service-detail-feature">Fast, reliable UK hosting</li>
+          <li class="service-detail-feature">Regular backups</li>
+          <li class="service-detail-feature">Content updates on request</li>
+          <li class="service-detail-feature">Uptime monitoring</li>
+        </ul>
+        <a href="contact.html?service=hosting" class="btn btn-primary">Get a Quote for This</a>
+      </div>
+      <div class="service-detail-visual" data-animate="fade-up" data-delay="200" aria-hidden="true">
+        <div style="width:100%;">
+          <div style="background:var(--white);border-radius:16px;padding:24px;border:1px solid var(--border-light);box-shadow:var(--shadow-sm);">
+            <div style="font-family:'Poppins',sans-serif;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--grey-light);margin-bottom:16px;">Server Status</div>
+            <div style="display:flex;align-items:center;gap:12px;background:var(--mist-deep);border-radius:10px;padding:14px 16px;margin-bottom:10px;">
+              <div style="width:10px;height:10px;background:#28C840;border-radius:50%;animation:pulse 2s infinite;"></div>
+              <div style="font-size:13px;font-weight:600;color:var(--slate);">oaklinewebsites.com</div>
+              <div style="margin-left:auto;font-size:11px;font-weight:700;color:#28C840;">Online</div>
+            </div>
+            <div style="font-size:12px;color:var(--grey);text-align:center;margin-top:12px;">99.9% uptime · SSL Active · Backed up daily</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Branding -->
+    <div class="service-detail reverse" id="branding">
+      <div data-animate="fade-up">
+        <div class="service-detail-number" aria-hidden="true">06</div>
+        <h2 class="service-detail-title">Logo &amp; Branding</h2>
+        <p class="service-detail-desc">If you need a logo or visual identity alongside your new website, we can help. Clean, professional brand marks that look great everywhere — digital and print.</p>
+        <ul class="service-detail-features" aria-label="Features included">
+          <li class="service-detail-feature">Custom logo design</li>
+          <li class="service-detail-feature">Brand colour palette</li>
+          <li class="service-detail-feature">Typography selection</li>
+          <li class="service-detail-feature">PNG, SVG &amp; PDF file formats</li>
+          <li class="service-detail-feature">Two rounds of revisions included</li>
+        </ul>
+        <a href="contact.html?service=branding" class="btn btn-primary">Get a Quote for This</a>
+      </div>
+      <div class="service-detail-visual" data-animate="fade-up" data-delay="200" aria-hidden="true">
+        <div style="display:flex;flex-direction:column;gap:12px;width:100%;">
+          <div style="background:var(--oak-deep);border-radius:14px;padding:24px;display:flex;align-items:center;justify-content:center;gap:12px;">
+            <svg width="36" height="36" viewBox="0 0 28 28" fill="none"><path d="M14 3 C14 3 6 10 6 16 C6 20.4 9.6 24 14 24 C18.4 24 22 20.4 22 16 C22 10 14 3 14 3Z" fill="#6FAF7B"/><rect x="12.5" y="20" width="3" height="5" rx="1.5" fill="#A8D5B0"/></svg>
+            <span style="font-family:'Poppins',sans-serif;font-weight:900;font-size:22px;color:white;letter-spacing:1px;">Oak<span style="color:#6FAF7B;">line</span></span>
+          </div>
+          <div style="background:var(--mist-deep);border-radius:14px;padding:16px;display:flex;gap:8px;">
+            <div style="width:36px;height:36px;background:#2E5E3E;border-radius:8px;"></div>
+            <div style="width:36px;height:36px;background:#6FAF7B;border-radius:8px;"></div>
+            <div style="width:36px;height:36px;background:#F4F7F5;border-radius:8px;border:1px solid var(--border);"></div>
+            <div style="width:36px;height:36px;background:#2B2B2B;border-radius:8px;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section-mist" aria-labelledby="servicesPricingHeading">
+  <div class="container">
+    <div class="section-header text-center" data-animate="fade-up">
+      <div class="eyebrow">Pricing</div>
+      <h2 id="servicesPricingHeading" class="section-title">Fixed prices. No surprises.</h2>
+      <p class="section-desc">One-off payments — no monthly fees, no hidden extras. You own your website outright.</p>
+    </div>
+    <div class="pricing-grid" role="list">
+      <article class="pricing-card" role="listitem" data-animate="fade-up" data-delay="0">
+        <div class="pricing-top">
+          <div class="pricing-badge">Starter</div>
+          <div class="pricing-name">Basic Site</div>
+          <div class="pricing-price">£299<span> one-off</span></div>
+          <p class="pricing-desc">Perfect for getting online fast.</p>
+        </div>
+        <ul class="pricing-features" aria-label="Features included">
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Up to 3 pages</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Mobile responsive</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Contact form</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Google-ready</li>
+          <li class="pricing-feature disabled" aria-label="Not included"><span class="check" aria-hidden="true">—</span>E-commerce</li>
+        </ul>
+        <a href="contact.html?plan=basic" class="btn btn-ghost pricing-cta">Get Started</a>
+      </article>
+      <article class="pricing-card featured" role="listitem" data-animate="fade-up" data-delay="100">
+        <div class="featured-label" aria-label="Most popular option">Most Popular</div>
+        <div class="pricing-top">
+          <div class="pricing-badge">Business</div>
+          <div class="pricing-name">Business Site</div>
+          <div class="pricing-price">£499<span> one-off</span></div>
+          <p class="pricing-desc">Everything a growing business needs.</p>
+        </div>
+        <ul class="pricing-features" aria-label="Features included">
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Up to 6 pages</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Mobile responsive</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Contact form</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Google-ready + SEO</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Blog / news section</li>
+        </ul>
+        <a href="contact.html?plan=business" class="btn btn-primary pricing-cta">Get Started <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="pricing-card" role="listitem" data-animate="fade-up" data-delay="200">
+        <div class="pricing-top">
+          <div class="pricing-badge">Full Package</div>
+          <div class="pricing-name">E-Commerce</div>
+          <div class="pricing-price">£799<span> one-off</span></div>
+          <p class="pricing-desc">Sell online with a complete shop.</p>
+        </div>
+        <ul class="pricing-features" aria-label="Features included">
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Unlimited pages</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Online shop setup</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Payment integration</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Full SEO package</li>
+          <li class="pricing-feature"><span class="check" aria-hidden="true">✓</span>Priority support</li>
+        </ul>
+        <a href="contact.html?plan=ecommerce" class="btn btn-ghost pricing-cta">Get Started</a>
+      </article>
+    </div>
+    <p class="pricing-note" data-animate="fade-up">Need something different? <a href="contact.html">Get in touch</a> — we'll put together a bespoke quote for you.</p>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="cta-band" aria-labelledby="servicesCtaHeading">
+  <div class="container">
+    <div class="cta-inner" data-animate="fade-up">
+      <h2 id="servicesCtaHeading" class="cta-heading">Not sure which package is right?</h2>
+      <p class="cta-desc">Just drop us a message. We'll have a quick chat and point you in the right direction — no hard sell.</p>
+      <div class="cta-actions">
+        <a href="contact.html" class="btn btn-white btn-lg">Get in Touch</a>
+        <a href="mailto:hello@oaklinewebsites.com" class="cta-email">hello@oaklinewebsites.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-hills" aria-hidden="true">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="200" cy="100" rx="500" ry="120" fill="rgba(111,175,123,0.08)"/>
+      <ellipse cx="900" cy="110" rx="700" ry="130" fill="rgba(111,175,123,0.06)"/>
+    </svg>
+  </div>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo footer-logo">
+          <svg width="32" height="32" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <path d="M14 3 C14 3 6 10 6 16 C6 20.4 9.6 24 14 24 C18.4 24 22 20.4 22 16 C22 10 14 3 14 3Z" fill="#6FAF7B"/>
+            <rect x="12.5" y="20" width="3" height="5" rx="1.5" fill="#4DA89B"/>
+          </svg>
+          <span class="footer-wordmark">Oak<span>line</span></span>
+        </a>
+        <p class="footer-tagline">Affordable websites for small businesses across the UK.</p>
+        <a href="mailto:hello@oaklinewebsites.com" class="footer-email">hello@oaklinewebsites.com</a>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-nav-col">
+          <h3 class="footer-nav-heading">Pages</h3>
+          <ul role="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav-col">
+          <h3 class="footer-nav-heading">Services</h3>
+          <ul role="list">
+            <li><a href="#design">Web Design</a></li>
+            <li><a href="#seo">SEO</a></li>
+            <li><a href="#ecommerce">E-Commerce</a></li>
+            <li><a href="#hosting">Hosting</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav-col">
+          <h3 class="footer-nav-heading">Legal</h3>
+          <ul role="list">
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© <span id="footerYear"></span> Oakline. All rights reserved.</p>
+      <p class="footer-location">Based in the UK · Serving clients nationwide</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
